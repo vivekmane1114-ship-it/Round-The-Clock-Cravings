@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080807"><meta name="description" content="Round The Clock Craving's — grab tasty food day and night at Famous Chowk, Sangvi, Pune.">
+<title>Round The Clock Craving's | Grab Tasty Food Day and Night</title>
+<link rel="icon" href="assets/rtc-logo.webp">
+<style>
+:root{--black:#080807;--black2:#11110f;--panel:#171713;--gold:#eabf57;--gold2:#ffd978;--cream:#f6f0e5;--muted:#b8b0a1;--line:#3d3424;--green:#20a45b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--cream);font-family:Inter,Arial,sans-serif}button,input{font:inherit}a{color:inherit;text-decoration:none}img{max-width:100%}
+/* WhatsApp-inspired check-in welcome */
+.welcome-screen{min-height:100svh;background:#050606;display:grid;place-items:center;padding:22px 14px}.welcome-phone{width:min(490px,100%);background:#1d2527;border:1px solid #293234;border-radius:22px;overflow:hidden;box-shadow:0 24px 80px #000a}.welcome-top{height:64px;display:flex;align-items:center;gap:13px;padding:0 20px;background:#0c1112;border-bottom:1px solid #252d2e}.welcome-top img{width:39px;height:39px;border-radius:50%;object-fit:cover}.welcome-top b{font-weight:600;font-size:17px}.welcome-body{padding:18px 18px 0}.welcome-date{text-align:center;background:#11191b;color:#aab4b5;width:max-content;margin:0 auto 18px;padding:8px 14px;border-radius:9px;font-size:12px}.secure-note{background:#11191b;color:#9bd9c7;border-radius:9px;text-align:center;padding:12px;font-size:12px;line-height:1.5;margin-bottom:18px}.welcome-message{background:#143e32;border-radius:14px 14px 3px 14px;padding:14px 16px;width:88%;margin-left:auto;color:#f6fff9;font-size:15px;line-height:1.45}.welcome-message small{display:block;text-align:right;color:#a9c4b9;margin-top:7px}.welcome-card{background:#222b2d;border-radius:13px;margin:16px 0 0;overflow:hidden}.welcome-art{background:#050505;min-height:285px;display:grid;place-items:center;padding:20px}.welcome-art img{width:min(280px,82%);height:260px;object-fit:contain}.welcome-copy{font-size:19px;line-height:1.42;padding:17px 17px 9px}.welcome-brand{padding:8px 17px 15px;font-size:16px}.welcome-brand small{display:block;color:#aeb8b9;font-size:12px;margin-top:6px}.welcome-table{margin:0 17px 15px;display:inline-flex;border:1px solid #8b6a31;color:#f1c65e;border-radius:4px;padding:7px 10px;font-size:10px;font-weight:800;letter-spacing:.16em}.welcome-cta{display:block;width:100%;background:#202b2d;border:0;border-top:1px solid #394447;color:#32c875;padding:17px 10px;font-size:17px;font-weight:800;cursor:pointer}.welcome-cta:hover{background:#293638}.welcome-chatbar{height:64px;background:#101718;color:#869294;display:flex;align-items:center;padding:0 20px;font-size:15px}
+/* Site shell */
+.site{display:none}.site.show{display:block}.header{position:sticky;top:0;z-index:30;background:#090908ed;backdrop-filter:blur(14px);border-bottom:1px solid #332a1b}.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 22px;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}.brand span{line-height:1.4}.brand em{font-style:normal;color:var(--gold)}.navlinks{display:flex;gap:24px;color:#d5cdbd;font-size:12px}.navlinks a:hover{color:var(--gold)}.nav-right{display:flex;align-items:center;gap:12px}.table-indicator{font-size:10px;color:var(--gold);border:1px solid #70562a;padding:8px 10px;letter-spacing:.1em}.cart-button{background:var(--gold);color:#171107;border:0;border-radius:3px;padding:11px 14px;font-weight:900;font-size:12px;cursor:pointer}
+.hero{max-width:1240px;margin:auto;padding:54px 22px 52px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.24em;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(43px,6.3vw,78px);line-height:.98;letter-spacing:-.045em;margin:17px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:540px;color:#c6bdac;line-height:1.8;font-size:14px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border:1px solid var(--gold);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}.btn.gold{background:var(--gold);color:#171107}.btn.outline{color:var(--gold)}.hero-visual{min-height:420px;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #594421;background:radial-gradient(circle at 50% 48%,#48351b 0,#1c1810 38%,#0c0c0a 73%)}.hero-visual:before,.hero-visual:after{content:"";position:absolute;border:1px solid #d4a74b66;border-radius:50%;width:340px;height:340px}.hero-visual:after{width:275px;height:275px}.hero-logo{width:min(67%,300px);z-index:1;filter:drop-shadow(0 14px 30px #000)}.hero-caption{position:absolute;bottom:16px;right:17px;color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.trustbar{border-block:1px solid var(--line);background:#11110e}.trust-inner{max-width:1240px;margin:auto;padding:17px 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.trust-item{font-size:12px;color:#d7cfbf}.trust-item b{display:block;color:var(--gold);font-size:9px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+.section{max-width:1240px;margin:auto;padding:66px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.section h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(31px,4vw,49px);margin:8px 0 0}.intro{color:var(--muted);font-size:12px;line-height:1.8;max-width:430px}.category-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;margin:0 0 30px}.category-tile{border:1px solid #4c3c22;background:linear-gradient(145deg,#211b10,#11110e);padding:18px 12px;text-align:center;cursor:pointer;transition:.2s}.category-tile:hover,.category-tile.active{background:#d9ad4d;color:#171107;border-color:#f2d17c}.category-tile .symbol{font-size:23px;display:block;margin-bottom:9px}.category-tile b{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.offers-section{background:linear-gradient(105deg,#17140e,#0d0d0b);border-block:1px solid var(--line)}.offers-wrap{max-width:1240px;margin:auto;padding:66px 22px}.offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.offer-card{border:1px solid #514329;background:#11110e;padding:22px}.offer-card .offer-tag{display:inline-block;color:#171107;background:var(--gold);padding:5px 8px;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.offer-card h3{font:500 24px Georgia,serif;margin:16px 0 8px}.offer-card p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}.offers-empty{border:1px dashed #514329;padding:26px;text-align:center;color:var(--muted);font-size:13px}.offers-empty b{display:block;color:var(--gold);margin-bottom:6px}
+.menu-tools{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:17px}.filters{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid #51452f;color:#d8cfbd;background:#11110e;border-radius:99px;padding:8px 12px;font-size:10px;cursor:pointer}.chip.active,.chip:hover{background:var(--gold);color:#171107;border-color:var(--gold);font-weight:900}.search{background:#11110e;color:#fff;border:1px solid #51452f;padding:10px 12px;min-width:210px;font-size:12px}.menu-grid{display:grid;grid-template-columns:1fr;gap:12px}.dish{background:linear-gradient(145deg,#1a1915,#10100e);border:1px solid #342d20;padding:17px;min-height:146px;display:flex;flex-direction:column;transition:.18s}.dish:hover{border-color:#b38b3c;transform:translateY(-2px)}.dish-top{display:flex;justify-content:space-between;gap:12px}.dish h3{font-size:13px;line-height:1.4;margin:0 0 6px}.dish .sub{font-size:9px;color:#a99f8d;letter-spacing:.12em;text-transform:uppercase}.price{white-space:nowrap;color:var(--gold2);font-weight:900;font-size:14px}.variant{display:inline-block;border:1px solid #4d422e;color:#c9bfad;padding:4px 7px;margin:10px 5px 0 0;font-size:9px}.dish-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:13px}.add{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:7px 11px;font-size:10px;font-weight:900;cursor:pointer}.add:hover{background:var(--gold);color:#171107}.empty{color:var(--muted);padding:25px}
+.feature-band{background:linear-gradient(105deg,#1b170e,#0d0d0b);border-block:1px solid #44351e}.feature-inner{max-width:1240px;margin:auto;padding:46px 22px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature-inner h2{font:500 clamp(30px,4vw,45px)/1.05 Georgia,serif;margin:10px 0}.feature-inner p{color:#c8beab;line-height:1.8;font-size:13px}.feature-stat{border:1px solid #6a5129;padding:24px;background:#0c0c0a}.feature-stat b{color:var(--gold);font-size:10px;letter-spacing:.18em;text-transform:uppercase}.feature-stat strong{display:block;font:36px Georgia,serif;margin:10px 0}
+.contact{background:#10100d;border-top:1px solid var(--line)}.contact-inner{max-width:1240px;margin:auto;padding:55px 22px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact h2{font:500 40px Georgia,serif;margin:10px 0}.contact p{color:#c2b9a9;font-size:13px;line-height:1.8}.contact-card{border:1px solid #5b4726;padding:23px;background:#0a0a08}.contact-card div{margin:10px 0;color:#d8cfbf;font-size:12px}.contact-card b{color:var(--gold);display:inline-block;min-width:94px;font-size:9px;letter-spacing:.13em;text-transform:uppercase}.footer{max-width:1240px;margin:auto;padding:24px 22px 90px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#a9a08e;font-size:10px}.footer b{color:var(--gold);letter-spacing:.12em}.footer a{color:var(--gold);text-decoration:underline}
+.cart-dock{position:fixed;z-index:35;bottom:17px;left:50%;transform:translateX(-50%);display:none;align-items:center;gap:18px;border:0;border-radius:99px;background:var(--gold);color:#171107;padding:14px 21px;font-weight:900;box-shadow:0 12px 40px #000a;cursor:pointer;white-space:nowrap}.cart-dock.show{display:flex}.modal-bg{position:fixed;inset:0;background:#000c;z-index:60;display:none;align-items:flex-end;justify-content:center}.modal-bg.open{display:flex}.modal{width:min(650px,100%);max-height:90svh;overflow:auto;background:#171713;border:1px solid #80612d;padding:22px 22px 28px}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal-head h2{font:30px Georgia,serif;margin:0}.close{border:1px solid #68522b;background:transparent;color:var(--gold);padding:8px 12px;cursor:pointer}.cart-row{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #3a3326;padding:13px 0;font-size:12px}.qty{display:flex;align-items:center;gap:8px}.qty button{width:25px;height:25px;background:#292216;border:1px solid #6b542a;color:var(--gold);cursor:pointer}.total{display:flex;justify-content:space-between;color:var(--gold2);font-size:19px;font-weight:900;padding:19px 0}.field{width:100%;background:#0c0c0a;border:1px solid #54452b;color:white;padding:12px;margin:7px 0 13px}.wa{width:100%;background:#1da65a;border:0;color:white;padding:15px;font-weight:900;cursor:pointer}.fineprint{color:#a99f8d;font-size:10px;line-height:1.7}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:40px}.hero-visual{min-height:330px}.navlinks{display:none}.trust-inner{grid-template-columns:repeat(2,1fr)}.category-tiles{grid-template-columns:repeat(3,1fr)}.offers-grid{grid-template-columns:1fr}.feature-inner,.contact-inner{grid-template-columns:1fr}}
+@media(max-width:520px){.nav{padding:10px 13px}.brand img{width:42px;height:42px}.brand{font-size:9px}.table-indicator{display:none}.hero{padding:35px 16px}.hero h1{font-size:49px}.hero-visual{min-height:260px}.trust-inner{padding:15px;gap:13px}.section{padding:48px 15px}.section-head{display:block}.intro{margin-top:12px}.category-tiles{grid-template-columns:repeat(2,1fr)}.feature-inner,.contact-inner{padding:40px 16px}.welcome-art{min-height:245px}.welcome-art img{height:220px}}
+</style></head><body>
+<!-- Welcome/check-in screen appears first; QR URL ?table=1..8 sets the table automatically. -->
+<section class="welcome-screen" id="welcomeScreen"><div class="welcome-phone">
+ <div class="welcome-top"><img src="assets/rtc-logo.webp" alt="RTC logo"><b>Round The Clock Craving's</b></div>
+ <div class="welcome-body"><div class="welcome-date" id="welcomeDate">Welcome</div><div class="secure-note">Welcome to Round The Clock Craving's. Your table is ready — explore our menu and enjoy your visit.</div>
+ <div class="welcome-message">Hi! I'd like to explore the menu of ROUND THE CLOCK CRAVING'S.<small>Just now ✓✓</small></div>
+ <div class="welcome-card"><div class="welcome-art"><img src="assets/rtc-logo.webp" alt="Round The Clock Craving's official logo"></div><div class="welcome-copy">You have checked in, and we're glad to have you here.</div><div class="welcome-brand">ROUND THE CLOCK CRAVING'S<small>Grab tasty food day and night</small></div><div class="welcome-table" id="welcomeTable">WELCOME, GUEST</div><button class="welcome-cta" onclick="enterSite()">↗ &nbsp; Explore our menu</button><a class="welcome-cta" href="https://wa.me/918552948921" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+ </div><div class="welcome-chatbar">Message</div>
+</div></section>
+<div class="site" id="site">
+<header class="header"><nav class="nav"><a class="brand" href="#top"><img src="assets/rtc-logo.webp" alt="RTC"><span>ROUND THE CLOCK<br><em>CRAVING'S</em></span></a><div class="navlinks"><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#story">Our Story</a><a href="#contact">Find Us</a></div><div class="nav-right"><span class="table-indicator" id="navTable">GUEST</span><button class="cart-button" onclick="openCart()">MY ORDER · <span id="navCount">0</span></button></div></nav></header>
+<main id="top">
+<section class="hero"><div><div class="eyebrow">Good food · Great mood · All day</div><h1>Grab tasty food<br><span>day and night.</span></h1><p>From burgers and cheesy pizzas to wraps, momos, loaded fries, coffee, thick shakes and refreshing mojitos — make every craving count at Round The Clock Craving's.</p><div class="hero-actions"><a class="btn gold" href="#menu">Discover the menu ↗</a><a class="btn outline" href="https://wa.me/918552948921" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div><div class="hero-visual"><img class="hero-logo" src="assets/rtc-logo.webp" alt="Round The Clock Craving's logo"><div class="hero-caption">Famous Chowk · Sangvi · Pune</div></div></section>
+<div class="trustbar"><div class="trust-inner"><div class="trust-item"><b>Visit us</b>Famous Chowk, Sangvi, Pune</div><div class="trust-item"><b>Open daily</b>10:00 AM – 10:00 PM</div><div class="trust-item"><b>Call / WhatsApp</b>85529 48921</div><div class="trust-item"><b>Follow us</b><a href="https://www.instagram.com/round_the_clock_cravings/" target="_blank" rel="noopener">@round_the_clock_cravings ↗</a></div></div></div>
+<section class="section" id="menu"><div class="section-head"><div><div class="eyebrow">Made for your cravings</div><h2>Explore our menu</h2></div><p class="intro">Choose a category, find your favourite, add it to your order and send your selection directly to us on WhatsApp.</p></div><div class="category-tiles" id="categoryTiles"></div><div class="menu-tools"><div class="filters" id="filters"></div><input class="search" id="searchBox" type="search" placeholder="Search dishes…" aria-label="Search menu"></div><div class="menu-grid" id="menuGrid"></div></section>
+<section class="offers-section" id="offers"><div class="offers-wrap"><div class="section-head"><div><div class="eyebrow">Special savings</div><h2>Offers & combos</h2></div><p class="intro">Check the latest deals before you order. Any active offers will be listed here.</p></div><div class="offers-grid" id="offersGrid"></div></div></section>
+<section class="feature-band" id="story"><div class="feature-inner"><div><div class="eyebrow">Your neighbourhood food stop</div><h2>There's always room for one more craving.</h2><p>Drop in with friends, take a quick break or treat yourself to something delicious. Round The Clock Craving's is here for your favourite bites and sips in Sangvi.</p><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Famous+Chowk+Sangvi+Pune" target="_blank" rel="noopener">Get directions ↗</a></div><div class="feature-stat"><b>We're serving</b><strong>10 AM – 10 PM</strong><p>Every day<br>Famous Chowk, Sangvi, Pune</p></div></div></section>
+<section class="contact" id="contact"><div class="contact-inner"><div><div class="eyebrow">Come hungry, leave happy</div><h2>Find your way to us.</h2><p>We're at Famous Chowk, Sangvi, Pune. Visit during our opening hours or message us for enquiries and orders.</p><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Famous+Chowk+Sangvi+Pune" target="_blank" rel="noopener">Open in Google Maps ↗</a></div><div class="contact-card"><div><b>Address</b>Famous Chowk, Sangvi, Pune</div><div><b>Hours</b>10:00 AM – 10:00 PM</div><div><b>WhatsApp</b><a href="https://wa.me/918552948921" target="_blank" rel="noopener">+91 85529 48921</a></div><div><b>Instagram</b><a href="https://maps.app.goo.gl/DxZ233UJSABpft9M8" target="_blank" rel="noopener">@round_the_clock_cravings</a></div></div></div></section>
+</main><footer class="footer"><div><b>ROUND THE CLOCK CRAVING'S</b><br>Grab tasty food day and night.</div><div>Famous Chowk, Sangvi, Pune · 10 AM – 10 PM<br>© <span id="year"></span> Round The Clock Craving's</div></footer>
+</div>
+<button class="cart-dock" id="cartDock" onclick="openCart()"><span id="dockCount">0 items</span><span id="dockTotal">₹0</span><span>View order →</span></button>
+<div class="modal-bg" id="cartBackdrop" onclick="if(event.target===this)closeCart()"><div class="modal"><div class="modal-head"><h2>Your order</h2><button class="close" onclick="closeCart()">Close ✕</button></div><div id="cartItems"></div><div class="total"><span>Total</span><span id="cartTotal">₹0</span></div><label for="customerName" class="eyebrow">Your name (optional)</label><input class="field" id="customerName" placeholder="Enter your name"><label for="tableNo" class="eyebrow">Table</label><input class="field" id="tableNo" readonly><button class="wa" onclick="sendWhatsApp()">SEND ORDER ON WHATSAPP ↗</button><p class="fineprint">WhatsApp opens with your order prepared. Please review and press Send. The cafe will confirm availability and the order. No payment is collected on this website.</p></div></div>
+<script>
+const menu = [
+{c:"Burgers",n:"Classic Burger",v:[["Veg",100],["Chicken",110]]},
+{c:"Burgers",n:"Classic Cheese Burger",v:[["Veg",120],["Chicken",130]]},
+{c:"Burgers",n:"Tangy Twist Burger",v:[["Veg",110],["Chicken",120]]},
+{c:"Burgers",n:"Cheese Tangy Twist Burger",v:[["Veg",130],["Chicken",140]]},
+{c:"Burgers",n:"Smokey Burger",v:[["Veg",110],["Chicken",120]]},
+{c:"Burgers",n:"Cheese Smoky Burger",v:[["Veg",140],["Chicken",160]]},
+{c:"Burgers",n:"Cheese BBQ Burger",v:[["Veg",120],["Chicken",130]]},
+{c:"Burgers",n:"Coleslaw Burger",v:[["Veg",110],["Chicken",120]]},
+{c:"Burgers",n:"SPL RTC Burger",v:[["Veg",150],["Chicken",170]]},
+{c:"Burgers",n:"Classic Paneer Burger",v:[["Paneer",120]]},
+{c:"Pizza",n:"Veg Cheese Pizza",v:[["Regular",140]]},
+{c:"Pizza",n:"Onion Capsicum Pizza",v:[["Regular",140]]},
+{c:"Pizza",n:"Golden Corn Pizza",v:[["Regular",140]]},
+{c:"Pizza",n:"Margherita",v:[["Regular",140]]},
+{c:"Pizza",n:"Classic Paneer Pizza",v:[["Regular",150]]},
+{c:"Pizza",n:"Paneer Tandoori Pizza",v:[["Regular",150]]},
+{c:"Pizza",n:"RTC Special Pizza",v:[["Regular",180]]},
+{c:"Wraps",n:"Classic Wrap",v:[["Veg",100],["Chicken",110]]},
+{c:"Wraps",n:"Classic Cheese Wrap",v:[["Veg",120],["Chicken",130]]},
+{c:"Wraps",n:"Tangy Twist Wrap",v:[["Veg",110],["Chicken",120]]},
+{c:"Wraps",n:"Cheese Tangy Twist Wrap",v:[["Veg",130],["Chicken",140]]},
+{c:"Wraps",n:"Smokey Wrap",v:[["Veg",110],["Chicken",120]]},
+{c:"Wraps",n:"Cheese Smokey Wrap",v:[["Veg",130],["Chicken",140]]},
+{c:"Fries",n:"Classic Fries",v:[["Regular",100]]},
+{c:"Fries",n:"Classic Cheese Fries",v:[["Regular",120]]},
+{c:"Fries",n:"Piri Piri Fries",v:[["Regular",110]]},
+{c:"Fries",n:"Piri Piri Cheese Fries",v:[["Regular",130]]},
+{c:"Fries",n:"Chilli Garlic Fries",v:[["Regular",120]]},
+{c:"Fries",n:"Chilli Cheese Fries",v:[["Regular",140]]},
+{c:"Fries",n:"Chicken Fries",v:[["Regular",140]]},
+{c:"Momos",n:"Veg Steam Momos",v:[["Regular",90]]},
+{c:"Momos",n:"Veg Fried Momos",v:[["Regular",100]]},
+{c:"Momos",n:"Chicken Steam Momos",v:[["Regular",100]]},
+{c:"Momos",n:"Chicken Fried Momos",v:[["Regular",110]]},
+{c:"Snacks",n:"Pizza Hot Pocket (4 pieces)",v:[["Regular",70]]},
+{c:"Snacks",n:"Veg Nuggets (6 pieces)",v:[["Regular",70]]},
+{c:"Snacks",n:"Potato Cheese Shot (6 pieces)",v:[["Regular",80]]},
+{c:"Snacks",n:"Chicken Pops (10 pieces)",v:[["Regular",80]]},
+{c:"Snacks",n:"Chicken Nuggets (6 pieces)",v:[["Regular",100]]},
+{c:"Frappe",n:"Vanilla Frappee",v:[["Regular",100]]},
+{c:"Frappe",n:"Chocolate Frappee",v:[["Regular",120]]},
+{c:"Frappe",n:"Caramel Frappee",v:[["Regular",130]]},
+{c:"Frappe",n:"Hazelnut Frappee",v:[["Regular",130]]},
+{c:"Frappe",n:"Irish Frappee",v:[["Regular",130]]},
+{c:"Frappe",n:"Strawberry Frappee",v:[["Regular",130]]},
+{c:"Frappe",n:"Green Apple Frappee",v:[["Regular",130]]},
+{c:"Frappe",n:"Oreo Frappee",v:[["Regular",150]]},
+{c:"Maggie",n:"Plain Maggie",v:[["Regular",50]]},
+{c:"Maggie",n:"Cheese Maggie",v:[["Regular",60]]},
+{c:"Maggie",n:"Veg Maggie",v:[["Regular",60]]},
+{c:"Maggie",n:"Veg Cheese Maggie",v:[["Regular",80]]},
+{c:"Hot Drinks",n:"Hot Milk",v:[["Regular",30]]},
+{c:"Hot Drinks",n:"Hot Coffee",v:[["Regular",40]]},
+{c:"Hot Drinks",n:"Hot Chocolate",v:[["Regular",50]]},
+{c:"Hot Drinks",n:"Hot Mokka",v:[["Regular",50]]},
+{c:"Chocolate",n:"Mokka (Chocolate Shake)",v:[["Regular",50]]},
+{c:"Chocolate",n:"Oreo Lava Cake",v:[["Regular",80]]},
+{c:"Chocolate",n:"Baby Tequilla (Chocolate Shot)",v:[["Regular",50]]},
+{c:"Thick Cold Coffee",n:"Kaffee",v:[["Regular",50]]},
+{c:"Thick Cold Coffee",n:"Kaffee with Crush",v:[["Regular",60]]},
+{c:"Thick Cold Coffee",n:"Snow Kaffee",v:[["Regular",60]]},
+{c:"Thick Cold Coffee",n:"Mokka Kaffee",v:[["Regular",60]]},
+{c:"Thick Cold Coffee",n:"Mokka Kaffee with Crush",v:[["Regular",70]]},
+{c:"Thick Cold Coffee",n:"Irish Kaffee",v:[["Regular",80]]},
+{c:"Thick Cold Coffee",n:"Irish Kaffee with Crush",v:[["Regular",90]]},
+{c:"Choco Creams",n:"Caramel-M",v:[["Regular",90]]},
+{c:"Choco Creams",n:"Caramel-B",v:[["Regular",90]]},
+{c:"Choco Creams",n:"Snow Caramel",v:[["Regular",90]]},
+{c:"Choco Creams",n:"Kit-Kat Caramel",v:[["Regular",110]]},
+{c:"Choco Creams",n:"Day & Night Caramel",v:[["Regular",110]]},
+{c:"Choco Creams",n:"Dryfruit Caramel",v:[["Regular",120]]},
+{c:"Milkshakes",n:"Vanilla Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Strawberry Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Pista Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Butterscotch Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Black Current Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Oreo Milkshake",v:[["Regular",80]]},
+{c:"Milkshakes",n:"Dryfruit Milkshake",v:[["Regular",100]]},
+{c:"Milkshakes",n:"Mango Milkshake (seasonal)",v:[["Regular",100]]},
+{c:"Milkshakes",n:"Kit-Kat Milkshake",v:[["Regular",110]]},
+{c:"Mojito",n:"Lemon Ice Tea",v:[["Regular",50]]},
+{c:"Mojito",n:"Mint & Lemon",v:[["Regular",80]]},
+{c:"Mojito",n:"Blue Whale",v:[["Regular",80]]},
+{c:"Mojito",n:"Strawberry",v:[["Regular",80]]},
+{c:"Mojito",n:"Blueberry",v:[["Regular",80]]},
+{c:"Mojito",n:"Green Apple",v:[["Regular",80]]},
+{c:"Mojito",n:"Watermelon",v:[["Regular",80]]},
+{c:"Mojito",n:"Kiwi",v:[["Regular",80]]},
+{c:"Mojito",n:"Spicy Mango",v:[["Regular",80]]},
+{c:"Mojito",n:"Chilli Guava",v:[["Regular",80]]}
+];
+const params=new URLSearchParams(location.search);const rawTable=params.get('table');const tableNum=rawTable&&/^[1-8]$/.test(rawTable)?Number(rawTable):null;const tableText=tableNum?`TABLE ${String(tableNum).padStart(2,'0')}`:'GUEST / WALK-IN';
+document.getElementById('welcomeTable').textContent=tableNum?tableText:'WELCOME, GUEST';document.getElementById('navTable').textContent=tableText;document.getElementById('tableNo').value=tableNum?tableText:'Guest / walk-in';document.getElementById('welcomeDate').textContent='ROUND THE CLOCK · SANGVI';
+const offers=[];
+function renderOffers(){const el=document.getElementById('offersGrid');el.innerHTML=offers.length?offers.map(offer=>`<article class="offer-card"><span class="offer-tag">${offer.tag}</span><h3>${offer.title}</h3><p>${offer.description}</p></article>`).join(''):`<div class="offers-empty" style="grid-column:1/-1"><b>No active offers right now</b>Follow our Instagram or ask us on WhatsApp for the latest deals.</div>`;}
+renderOffers();
+function enterSite(){document.getElementById('welcomeScreen').style.display='none';document.getElementById('site').classList.add('show');window.scrollTo({top:0,behavior:'instant'});}
+let active='All',cart={};const cats=['All',...new Set(menu.map(x=>x.c))];const filters=document.getElementById('filters'),grid=document.getElementById('menuGrid');
+const symbols={Burgers:'🍔',Pizza:'🍕',Wraps:'🌯',Fries:'🍟',Momos:'🥟',Snacks:'🍗',Frappe:'🥤',Maggie:'🍜','Hot Drinks':'☕',Chocolate:'🍫','Thick Cold Coffee':'🧋','Choco Creams':'🍮',Milkshakes:'🥛',Mojito:'🍹'};
+function renderCategoryTiles(){const el=document.getElementById('categoryTiles');el.innerHTML='';cats.filter(c=>c!=='All').slice(0,5).forEach(c=>{const b=document.createElement('button');b.className='category-tile'+(active===c?' active':'');b.innerHTML=`<span class="symbol">${symbols[c]||'✦'}</span><b>${c}</b>`;b.onclick=()=>setCategory(c);el.appendChild(b)})}
+function setCategory(c){active=c;document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.cat===c));renderCategoryTiles();render()}
+cats.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c==='All'?' active':'');b.dataset.cat=c;b.textContent=c;b.onclick=()=>setCategory(c);filters.appendChild(b)});
+function keyOf(n,v){return n+'::'+v}
+function render(){const query=document.getElementById('searchBox').value.trim().toLowerCase();grid.innerHTML='';let shown=0;menu.filter(x=>(active==='All'||x.c===active)&&(!query||(x.n+' '+x.c).toLowerCase().includes(query))).forEach(item=>item.v.forEach(v=>{shown++;const k=keyOf(item.n,v[0]);const d=document.createElement('article');d.className='dish';d.innerHTML=`<div class="dish-top"><div><h3>${item.n}</h3><div class="sub">${item.c}</div></div><div class="price">₹${v[1]}</div></div><div><span class="variant">${v[0]}</span></div><div class="dish-bottom"><span class="sub">Freshly prepared</span><button class="add" onclick='addItem(${JSON.stringify(k)},${JSON.stringify(item.n)},${JSON.stringify(v[0])},${v[1]})'>＋ ADD</button></div>`;grid.appendChild(d)}));if(!shown)grid.innerHTML='<div class="empty">No dishes found. Try another search or category.</div>';}
+document.getElementById('searchBox').addEventListener('input',render);
+function addItem(k,n,v,p){if(!cart[k])cart[k]={name:n,variant:v,price:p,qty:0};cart[k].qty++;updateCart()}
+function changeQty(k,d){if(!cart[k])return;cart[k].qty+=d;if(cart[k].qty<=0)delete cart[k];updateCart()}
+function count(){return Object.values(cart).reduce((s,x)=>s+x.qty,0)}function total(){return Object.values(cart).reduce((s,x)=>s+x.qty*x.price,0)}
+function updateCart(){let c=count(),t=total();document.getElementById('navCount').textContent=c;document.getElementById('dockCount').textContent=c+' item'+(c===1?'':'s');document.getElementById('dockTotal').textContent='₹'+t;document.getElementById('cartDock').classList.toggle('show',c>0);document.getElementById('cartItems').innerHTML=c?Object.entries(cart).map(([k,x])=>`<div class="cart-row"><div><b>${x.name}</b><div style="color:#aaa08e;font-size:10px">${x.variant} · ₹${x.price} each</div></div><div class="qty"><button onclick='changeQty(${JSON.stringify(k)},-1)'>−</button><b>${x.qty}</b><button onclick='changeQty(${JSON.stringify(k)},1)'>+</button><b style="color:var(--gold);min-width:45px;text-align:right">₹${x.qty*x.price}</b></div></div>`).join(''):'<div class="empty">Your cart is empty. Choose something from the menu.</div>';document.getElementById('cartTotal').textContent='₹'+t}
+function openCart(){document.getElementById('cartBackdrop').classList.add('open');updateCart()}function closeCart(){document.getElementById('cartBackdrop').classList.remove('open')}
+function sendWhatsApp(){if(!count()){alert('Please add at least one item.');return}const lines=Object.values(cart).map(x=>`• ${x.name} (${x.variant}) × ${x.qty} = ₹${x.qty*x.price}`);const name=document.getElementById('customerName').value.trim();const msg=`Hello Round The Clock Craving's! I would like to place an order.\n\n${lines.join('\n')}\n\nTotal: ₹${total()}\nTable: ${tableText}${name?'\nName: '+name:''}\n\nPlease confirm my order. Thank you!`;window.open('https://wa.me/918552948921?text='+encodeURIComponent(msg),'_blank','noopener')}
+document.getElementById('year').textContent=new Date().getFullYear();renderCategoryTiles();render();updateCart();
+</script></body></html>
